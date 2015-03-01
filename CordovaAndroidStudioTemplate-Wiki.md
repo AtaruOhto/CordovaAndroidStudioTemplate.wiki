@@ -13,6 +13,9 @@ Welcome to the CordovaAndroidStudioTemplate wiki!
 
 3: Sync the project with Gradle files.
 
-![Open the project with Android Studio_2](https://github.com/AtaruOhto/CordovaAndroidStudioTemplate/wiki/images/sync_proj_with_gradle.png)
+![Sync the project with Gradle](https://github.com/AtaruOhto/CordovaAndroidStudioTemplate/wiki/images/sync_proj_with_gradle.png)
 
 4: Build.
+
+![Build the Project](https://github.com/AtaruOhto/CordovaAndroidStudioTemplate/wiki/images/build_proj.png)
+
